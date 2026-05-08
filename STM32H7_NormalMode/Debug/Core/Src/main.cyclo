@@ -1,0 +1,7 @@
+../Core/Src/main.c:67:6:HAL_FDCAN_RxFifo0Callback	3
+../Core/Src/main.c:88:5:main	4
+../Core/Src/main.c:169:6:SystemClock_Config	4
+../Core/Src/main.c:229:13:MX_FDCAN2_Init	3
+../Core/Src/main.c:296:13:MX_GPIO_Init	1
+../Core/Src/main.c:331:6:MPU_Config	1
+../Core/Src/main.c:362:6:Error_Handler	1
